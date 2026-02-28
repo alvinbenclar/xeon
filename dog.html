@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crazy Science Facts</title>
+    <style>
+        body {
+            background-color: black;
+            color: lime;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        button {
+            background-color: red;
+            color: white;
+            padding: 15px 25px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #fact {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Crazy Science Facts 🤯</h1>
+
+    <button onclick="showFact()">Give Me a Fact!</button>
+
+    <p id="fact"></p>
+
+    <script>
+        var facts = [
+            "Octopuses have three hearts!",
+            "Bananas are radioactive!",
+            "Honey never spoils.",
+            "Sharks are older than trees.",
+            "Your stomach gets a new lining every few days.",
+            "A day on Venus is longer than a year on earth🌍.",
+            "Water can boil and freeze at the same time💧.",
+            "Some turtles can breathe through their butts🐢.",
+            "The Eiffel Tower grows in summer📈.",
+            "There are more stars in the universe than grains of sand on Earth⭐🌽#f900ff."
+        ];
+
+        function showFact() {
+            var randomNumber = Math.floor(Math.random() * facts.length);
+            document.getElementById("fact").innerHTML = facts[randomNumber];
+        }
+    </script>
+
+</body>
+</html>
